@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+feedparser
+sqlalchemy
+beautifulsoup4
+requests
+pandas
+numpy
+fastapi[all]
